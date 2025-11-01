@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background: #fff;
+}
+header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 0;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  background: #e0e0e0 url('https://via.placeholder.com/100') center/cover no-repeat;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+h1 {
+  font-size: 1.8rem;
+  color: #222;
+}
+.tagline {
+  color: #007BFF;
+  font-weight: 500;
+}
+.contact a {
+  color: #007BFF;
+  text-decoration: none;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  background: #007BFF;
+  padding: 0.5rem 0;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-size: 0.95rem;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+section h2 {
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #007BFF;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+ul {
+  list-style: none;
+}
+ul li {
+  margin-bottom: 0.5rem;
+}
+.skills-list li {
+  margin-bottom: 0.5rem;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.project-card {
+  background: #f1f1f1;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  background: #e7f1ff;
+}
+.contact-section {
+  text-align: center;
+}
+.btn {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  background: #007BFF;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #0056b3;
+}
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background: #f8f9fa;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+  color: #666;
+}
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
